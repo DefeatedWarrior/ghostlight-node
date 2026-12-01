@@ -11,6 +11,7 @@
 - Port LED resistors to 330 Ω
 - 10 V bulk capacitors on the 5 V rails
 - Enclosure drawing and XLR panel template
+- Switchable termination per port (instead of the J2T/J3T jumper): needs a switch that tolerates the line's -7 V to +12 V range, such as back-to-back MOSFETs or a photo-relay, plus a spare GPIO. Board revision required
 - Drive W5500 reset and bias pins from firmware
 
 ## Variants

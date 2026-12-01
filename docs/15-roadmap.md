@@ -11,6 +11,7 @@
 - **Port LED resistors** to 330 ohm so the LEDs are visible.
 - **Bulk capacitors** to 10 V rating on the 5 V rails.
 - **Enclosure drawing** and an XLR panel template.
+- **Switchable termination** per port, so the 120 ohm terminator can be turned on from the firmware or web page instead of fitting a jumper (J2T / J3T). The termination resistor sits across the data pair, so the switch must tolerate the line's common-mode range (about -7 V to +12 V). A single 2N7002 to GND will not do that: use back-to-back MOSFETs or a small photo-relay or similar solid-state switch in series with the resistor, driven from a spare GPIO (J5 has few left, so this may need a pin from the expansion header or an I/O expander). Keep the jumper footprint as a fallback. Needs a board revision, then a firmware setting like the bias one.
 - Consider **driving W5500 reset** and the **bias pins** from the firmware.
 
 ## Variants
