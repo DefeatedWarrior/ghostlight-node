@@ -15,7 +15,7 @@ Two identical ports. Each uses one **SN65HVD72DR** (3.3 V, half-duplex, 250 kbps
 | MCU pins | UART1 TX17 RX16 DIR39 | UART2 TX15 RX18 DIR40 |
 
 - **DIR** drives /RE and DE together. High = transmit, low = receive. A 10 kΩ pull-down keeps the port receiving while the MCU is in reset.
-- **Bias:** BIAS1/BIAS2 (GPIO1/2) high turns on a 240 Ω pull-up on A and a 240 Ω pull-down on B. Off by default.
+- **Bias:** BIAS1/BIAS2 (GPIO1/2) high turns on a 2N7002 that closes the bias chain (240 Ω from 3V3 to A, 240 Ω from B to GND). Off by default; the pull-up leg stays attached to A.
 - **Termination:** a shunt on J2T/J3T puts 120 Ω across A and B. Only on the **last** device of a line.
 - **Protection:** SM712 per port (-7 V to +12 V). No isolation, no series fuse.
 
