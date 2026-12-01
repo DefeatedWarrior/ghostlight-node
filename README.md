@@ -66,7 +66,7 @@ A *ghost light* is the single bulb left burning on an otherwise dark stage. The 
 | [08 Ordering guide](docs/08-ordering-guide.md) | [02 Architecture and power](docs/02-architecture-and-power.md) | [05 DMX ports](docs/05-dmx-ports.md) |
 | [09 Assembly guide](docs/09-assembly-guide.md) | [03 Pin map and connectors](docs/03-pinout-and-connectors.md) | [06 USB and debug](docs/06-usb-programming-debug.md) |
 | [10 Bring-up and test](docs/10-bring-up-and-test.md) | [04 Ethernet and PoE](docs/04-ethernet-and-poe.md) | [11 Known issues](docs/11-known-issues-and-verification-status.md) |
-| [14 Regenerating the design](docs/14-regenerating-the-design.md) | [12 PCB design notes](docs/12-pcb-design-notes.md) | [15 Roadmap / rev2](docs/15-roadmap.md) · [16 Bias firmware brief](docs/16-firmware-brief-bias-control.md) |
+| [14 Regenerating the design](docs/14-regenerating-the-design.md) | [12 PCB design notes](docs/12-pcb-design-notes.md) | [15 Roadmap / rev2](docs/15-roadmap.md) |
 
 The schematic is in [docs/schematic.pdf](docs/schematic.pdf).
 
