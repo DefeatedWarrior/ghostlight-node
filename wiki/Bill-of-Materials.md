@@ -30,7 +30,7 @@ These sum to about **USD 14-15 per board** before passives, PCB and shipping.
 | C1589 | C23 | 1 | 10 nF |
 | C29936 | C3 | 1 | 1 µF 25 V |
 | C32514 | C5 C50 | 2 | 220 µF 6.3 V 6.3×5.4 |
-| C45783 | C7 | 1 | 22 µF 0805 |
+| C33546009 | C7 | 1 | 22 µF 25 V X5R 0805 |
 | C2943053 | D1 D2 | 2 | SM712 TVS |
 | C12065 | D30 D40 | 2 | LTST-C193TGKT-5A green LED |
 | C2480 | D3 D4 D5 | 3 | SS14 |
@@ -46,20 +46,22 @@ These sum to about **USD 14-15 per board** before passives, PCB and shipping.
 | C25804 | R1 R5 R8-R11 R30 R40 | 8 | 10 k |
 | C23138 | R2 | 1 | 330 |
 | C23186 | R3 R4 | 2 | 5.1 k |
-| C23350 | R31 R32 R41 R42 | 4 | 240 1 % |
+| C423057 | R31 R32 R41 R42 | 4 | 240 0.5 % |
 | C25803 | R33 R43 | 2 | 100 k |
 | C22787 | R34 R44 | 2 | 120 1 % |
 | C21190 | R35 R45 | 2 | 1 k |
 | C22962 | R50 R51 | 2 | 220 |
-| C227572 | R6 | 1 | 12.4 k 1 % |
+| C22865 | R6 | 1 | 12.4 k 1 % |
 | C22935 | R7 R12 | 2 | 1 M |
-| C2886898 | SW1 SW2 | 2 | TL3342 tactile |
+| C412369 | SW1 SW2 | 2 | Shou Han TS5215A tactile (**check footprint**) |
 | C2913198 | U1 | 1 | ESP32-S3-WROOM-1-N8 |
 | C32843 | U2 | 1 | W5500 |
 | C48125 | U3 U4 | 2 | SN65HVD72DR |
 | C6186 | U5 | 1 | AMS1117-3.3 |
 | C7519 | U6 | 1 | USBLC6-2SC6 |
 | C2842189 | Y1 | 1 | 25 MHz 3225 20 pF (**check**) |
+
+The tactile switches were swapped to the TS5215A (C412369); its pad spacing has not been compared to the board footprint. The HR871150C was out of stock at the last check.
 
 Also buy two 2.54 mm shunts (C2689176) for J2T/J3T.
 

@@ -30,7 +30,7 @@ rev1 has **not been built or tested**. This page separates what was checked from
 
 9. **HR871150C pin map** was decoded from the datasheet drawing (VC1 / VC2 labels), not from a physical part. Verify TX/RX pairs, PoE centre taps and LED polarity by continuity.
 10. **DP9700 body orientation** relative to the pin row is not confirmed; the footprint reserves about 10.5 mm either side of the pin row.
-11. **Tactile switch**: the TL3342 footprint is assumed to match the actual switch part (E-Switch TL3342F160QG).
+11. **Tactile switch**: the board footprint is `SW_SPST_TL3342` (four pads at +/-3.15 mm x, +/-1.9 mm y, 1.7 x 1.0 mm), but the BOM now uses the Shou Han TS5215A (C412369, 5.2 x 5.2 mm) after the original went out of stock. **Its pad spacing has not been compared to the footprint.** Check the TS5215A drawing before soldering, or hold one against a 1:1 print.
 12. **220 uF capacitors** (6.3 x 5.4 mm) were matched by case size only; compare the datasheet drawing to the footprint.
 13. **No test points** are fitted on rev1. Probing 3V3, 5V, GND and the DMX lines relies on the header pins, the capacitors and the transceiver pins.
 14. **Enclosure**: there is no enclosure drawing yet. Mounting hole H3 at (4, 72) mm sits close to the RJ45 jack and the PoE module; check clearances before designing a case.

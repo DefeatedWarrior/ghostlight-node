@@ -18,7 +18,7 @@ Files: `bom/BOM_order.csv` (one line per part type with reference designators, v
 | C1589 | C23 | 1 | 10nF | Samsung CL10B103KB8NNNC 10nF | OK |
 | C29936 | C3 | 1 | 1uF | Samsung CL10B105KA8NNNC 1uF 25V X7R 0603 | OK |
 | C32514 | C5 C50 | 2 | 220uF | Honor RVT0J221M0605 220uF 6.3V 6.3x5.4 | OK |
-| C45783 | C7 | 1 | 22uF | Samsung CL21A226MAQNNNE 22uF 0805 | OK |
+| C33546009 | C7 | 1 | 22uF | Chinocera HGC0805R5226M250NSLJ 22uF 25V X5R 0805 | OK |
 | C2943053 | D1 D2 | 2 | SM712 | SM712 SOT-23 TVS | OK* |
 | C12065 | D30 | 1 | P1 | LITEON LTST-C193TGKT-5A emerald green 0603 | OK |
 | C12065 | D40 | 1 | P2 | LITEON LTST-C193TGKT-5A emerald green 0603 | OK |
@@ -37,15 +37,15 @@ Files: `bom/BOM_order.csv` (one line per part type with reference designators, v
 | C25804 | R1 R5 R8 R9 R10 R11 R30 R40 | 8 | 10k | UNI-ROYAL 0603WAF1002T5E | OK |
 | C23138 | R2 | 1 | 330 | UNI-ROYAL 0603WAF3300T5E | OK |
 | C23186 | R3 R4 | 2 | 5.1k | UNI-ROYAL 0603WAF5101T5E | OK |
-| C23350 | R31 R32 R41 R42 | 4 | 240 1% | UNI-ROYAL 0603WAF2400T5E | OK |
+| C423057 | R31 R32 R41 R42 | 4 | 240 0.5% | UNI-ROYAL 0603WAD2400T5E | OK |
 | C25803 | R33 R43 | 2 | 100k | UNI-ROYAL 0603WAF1003T5E | OK |
 | C22787 | R34 R44 | 2 | 120 1% | UNI-ROYAL 0603WAF1200T5E | OK |
 | C21190 | R35 R45 | 2 | 1k | UNI-ROYAL 0603WAF1001T5E | OK |
 | C22962 | R50 R51 | 2 | 220 | UNI-ROYAL 0603WAF2200T5E | OK |
-| C227572 | R6 | 1 | 12.4k 1% | Yageo AC0603FR-0712K4L 12.4k 1% | OK |
+| C22865 | R6 | 1 | 12.4k 1% | UNI-ROYAL 0603WAF1242T5E 12.4k 1% | OK |
 | C22935 | R7 R12 | 2 | 1M | UNI-ROYAL 0603WAF1004T5E | OK |
-| C2886898 | SW1 | 1 | BOOT | E-Switch TL3342F160QG | OK |
-| C2886898 | SW2 | 1 | RESET | E-Switch TL3342F160QG | OK |
+| C412369 | SW1 | 1 | BOOT | Shou Han TS5215A 160gf 5.2x5.2 SMD | CHECK |
+| C412369 | SW2 | 1 | RESET | Shou Han TS5215A 160gf 5.2x5.2 SMD | CHECK |
 | C2913198 | U1 | 1 | ESP32-S3-WROOM-1-N8 | Espressif ESP32-S3-WROOM-1-N8 | OK* |
 | C32843 | U2 | 1 | W5500 | WIZnet W5500 LQFP-48 | OK* |
 | C48125 | U3 U4 | 2 | SN65HVD72DR | TI SN65HVD72DR | OK* |
@@ -55,7 +55,9 @@ Files: `bom/BOM_order.csv` (one line per part type with reference designators, v
 
 ## Notes on specific lines
 
-- **Pin headers (C2337)**: the BOM lists the five header positions (J5, J6, J2T, J3T, J7) as 5 parts, but they are all cut from a **single 1x40 strip** (21 pins used in total). Buy one strip; LCSC's minimum order may force you to buy 5.
+- **Stock swaps (2026-12-01)**: C7 22 uF is now C33546009 (Chinocera 25 V X5R 0805), R6 12.4 k is C22865 (UNI-ROYAL 0603WAF1242T5E), R31/R32/R41/R42 240 ohm are C423057 (0.5 %, 0603WAD2400T5E), and SW1/SW2 are C412369 (Shou Han TS5215A, 5.2 x 5.2 mm). The switch is marked CHECK because its pad spacing was not compared to the `SW_SPST_TL3342` footprint.
+- **HR871150C (C19724786)** was out of stock at the last check and is not in the upload files; you still need 2 for a two-board order.
+- **Pin headers (C2337)**: the BOM lists the five header positions (J5, J6, J2T, J3T, J7) as 5 parts, but they are all cut from a **single 1x40 strip** (21 pins used in total). The purchase list now asks for 1 strip per board (it was 5); LCSC's minimum order may still force more.
 - **Jumper shunts (C2689176)**: two 2.54 mm shunts for J2T / J3T are on the purchase list (not on `BOM_order.csv`, which lists board parts only). Buy a few extra.
 - **PoE module (C5380091)**: the most expensive line (about $4-5.5). Stock was **22** when checked, which limits a first batch to a small number of boards. See [docs/08](08-ordering-guide.md) for alternatives.
 - **HR871150C jack (C19724786)**: stock varied between 14 and 248 on different days; price about $1.24-1.60.

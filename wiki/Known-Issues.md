@@ -30,7 +30,7 @@ rev1 is **not built or tested**. This page separates what was checked from what 
 
 9. **HR871150C pin map** decoded from a datasheet drawing.
 10. **DP9700 body orientation** unconfirmed.
-11. **TL3342 switch** and **220 µF cap** footprints matched by size only.
+11. **Tactile switch:** footprint is `SW_SPST_TL3342` but the BOM uses the Shou Han TS5215A (C412369); pad spacing not compared. **220 µF cap** footprint matched by size only.
 12. **No test points.**
 13. **No enclosure drawing**; mounting hole H3 sits close to the RJ45 and PoE module.
 
