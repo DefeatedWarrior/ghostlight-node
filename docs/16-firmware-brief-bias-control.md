@@ -31,6 +31,8 @@ Nothing here has been run on hardware. Rev1 has not been built yet. The values c
 
 ## 3. What exists in the code
 
+The firmware lives in its own repository, https://github.com/DefeatedWarrior/ghostlight-node-firmware (moved out of this repository). Paths below are relative to that repo. Check the code on its current `main` before relying on this list.
+
 - `components/board/include/board.h` already defines `BOARD_DMX_BIAS_GPIO { 1, 2 }`. No other code uses it. Use `-1` to mean "not fitted", as `BOARD_PORT_LED_GPIO` does.
 - `dmx_handler.c` reads per-port pins from `BOARD_*` arrays (`k_dir_pin[]`). Follow that pattern.
 - `config_manager` holds a `port_config_t` per port. Add the bias setting there, map it in `config_sanitize()`, and add it to the JSON import and export (`ports[n]` keys).
